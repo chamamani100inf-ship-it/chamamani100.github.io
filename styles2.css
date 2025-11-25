@@ -1,0 +1,14 @@
+
+.icon-img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    filter: brightness(0) invert(1); /* Para que se vea blanco */
+}
+
+
+body {
+    background: linear-gradient(180deg, #e84d8a, #e1699a, #c28db4, #7698b8);
+    min-height: 100vh;
+}
+

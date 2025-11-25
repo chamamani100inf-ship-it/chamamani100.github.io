@@ -1,0 +1,49 @@
+.image-container img{
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.image-container{
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 250px;
+    justify-items: stretch;
+    animation: animation 12s linear infinite;
+    overflow: hidden;
+}
+
+.cita-form {
+  background: linear-gradient(to right, #dc143c,#20b2aa);
+  color: #000000;
+}
+.zoom-img {
+    transition: transform 0.35s ease, filter 0.35s ease;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.zoom-img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.12);
+}
+
+/* Para los corchetes zoom */
+.zoom-img {
+    transition: transform 0.35s ease, filter 0.35s ease;
+    cursor: pointer;
+}
+
+.zoom-img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.12);
+}
+.bg-gradient {
+  background: linear-gradient(135deg, #e6f0ff, #ffffff);
+}
+
+#contador {
+  transition: all 0.5s ease-in-out;
+}
+
